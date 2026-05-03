@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "HealthCare AI",
+    "slug": "healthcare-ai-system",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Location needed for emergency donor matching",
+        "NSMicrophoneUsageDescription": "Microphone needed for voice appointment booking"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3D91"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-notifications",
+      "expo-font"
+    ]
+  }
+}
